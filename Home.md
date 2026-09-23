@@ -1,11 +1,3 @@
-Absolutely. For **Captain Cool: Decoded**, the GitHub Wiki should explain the project as a serious **interactive sports-data/documentary engineering project**, not just as a fan website.
-
-Below is a complete Wiki structure you can create in GitHub.
-
-# GitHub Wiki — CAPTAIN COOL: DECODED
-
-## Wiki Home / About
-
 ````markdown
 # CAPTAIN COOL: DECODED
 
